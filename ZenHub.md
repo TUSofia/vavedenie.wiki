@@ -1,4 +1,6 @@
 
+https://github.com/integrations/zenhub
+
 Project management and team collaboration inside GitHub
 Transform GitHub into a one-stop team collaboration suite! ZenHub adds robust features directly into your GitHub UI, enabling you to stay in your workflow without distractions – there are no new queues to check, entries to update, or priorities to manage outside of GitHub. Because ZenHub’s features are powered by native GitHub issues, it doesn’t create more process; it gets out of your way so you can focus on shipping awesome products!
 
